@@ -40,7 +40,7 @@ Once your browser window opens, locate the src folder and click on the related "
 P.S. You can play and choose whatever hyperparameters, network size, task size, and data rates you want to experiment with.
 
 # Related publication
-S. Al-Shareeda, N. Saeed, K. Redmill, B. A. Jabr, Y. Bin Salamah, A. Al-Dubai, and F. Ozguner, "Novel DT-assisted vehicular task offloading for cloud, edge, and hybrid deployments," *IEEE Transactions on Vehicular Technology*, 2025.
+S. Al-Shareeda, N. Saeed, K. Redmill, B. A. Jabr, Y. Bin Salamah, A. Al-Dubai, and F. Ozguner, "Novel DT-assisted vehicular task offloading for cloud, edge, and hybrid deployments," *IEEE Transactions on Vehicular Technology*, vol. 75, no. 4, pp. 6565-6581, Apr. 2026, doi: [10.1109/TVT.2025.3620810](https://doi.org/10.1109/TVT.2025.3620810).
 
 # Author
 Sarah Al-Shareeda. The work was carried out at CAR, The Ohio State University (USA), Istanbul Technical University and BTS (Türkiye), and BCRG (UK). The author is now with the Saiiara Research Lab, Universiti Malaya.
